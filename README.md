@@ -2,6 +2,8 @@
 
 AI speech coaching: record or upload a speech, get measured delivery metrics plus an evidence-based AI evaluation, track progress, export a PDF, and talk to an AI coach that knows your history.
 
+**Public deployed app:** https://orato-speaking-studio.lovable.app
+
 Stack: TanStack Start (React 19, Vite), Tailwind v4, Framer Motion, Recharts, Supabase (Auth, Postgres, Storage), jsPDF.
 
 ## Quick look without any setup: demo mode
